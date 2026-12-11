@@ -42,6 +42,7 @@ router.post('/addreferals', createReferal);
 
 const razorpay = new Razorpay({
     key_id: "rzp_live_HJLLQQPlyQFOGr",
+    key_secret: "kIkZtiaLc9AZSILKsvyUWwrp",
   });
   
   // Create order endpoint
